@@ -1,0 +1,46 @@
+.app {
+    text-align: center;
+  }
+  
+  .app h1 {
+    font-size: 56px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #111827;
+  }
+  
+  .square {
+    width: 550px;
+    height: 550px;
+    background-color: #ffcc00;
+    border: 4px solid black;
+    margin: 0 auto;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .circle {
+    width: 440px;
+    height: 440px;
+    background-color: #2864e8;
+    border: 4px solid black;
+    border-radius: 50%;
+  }
+  
+  @media (max-width: 650px) {
+    .square {
+      width: 85vw;
+      height: 85vw;
+    }
+  
+    .circle {
+      width: 80%;
+      height: 80%;
+    }
+  
+    .app h1 {
+      font-size: 36px;
+    }
+  }
